@@ -2,7 +2,7 @@
  "level": 3,
  "use": "personal",
  "core": "price of gold now, change since the day before, recent trend",
- "asked": "just a number, in digital numerals",
+ "asked": "just a number, in digital numerals, black with white numbers",
  "theme": true,
  "build": "rates",
  "things": [

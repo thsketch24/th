@@ -4,8 +4,7 @@ const CODES = ["USD", "EUR", "GBP", "INR", "AED", "AUD", "BDT", "CAD", "CHF", "C
 const OUNCE = 31.1034768;   // grams in a troy ounce
 const WEIGHTS = { "Ounce": ["oz", OUNCE], "Gram": ["g", 1], "10 grams": ["10 g", 10], "Kilogram": ["kg", 1000] };
 const FULL = { maxWidth: "infinity", maxHeight: "infinity" };
-const P = (light, dark) => ({ light, dark });
-const INK = "#FFFFFF", GRAY = "#FFFFFFB3", GOLD = P("#F2C14E", "#E8B440"), GROUND = P("#0F3A2E", "#0A2A21");
+const INK = "#FFFFFF", GRAY = "#FFFFFFB3", DIGITS = "#FFFFFF", GROUND = "#000000";
 
 const getJson = async (url, name) => {
   const r = await fetch(url);
@@ -43,7 +42,7 @@ const segments = (which, w, h) => { const k = w * 0.19, g = k * 0.09, m = h / 2,
 // The number, as large as w x h lets it be
 const display = (text, w, h, color, label) => {
   const n = text.replace(".", "").length, dots = text.length - n, units = n + (n - 1) * 0.22 + dots * 0.3;
-  const dw = Math.min(w / units, h / 1.75), dh = Math.min(h, dw * 2.4), gap = dw * 0.22, k = dw * 0.19, kids = [];
+  const dw = Math.min(w / units, h / 1.75), dh = Math.min(h, dw * (w < 150 ? 2.1 : 2.4)), gap = dw * 0.22, k = dw * 0.19, kids = [];
   [...text].forEach((c, i) => {
     if (c === ".") { const l = (0.3 * dw - k) / 2 / (0.3 * dw), y = 1 - k / dh; kids.push(Path({ d: [["M", l, y], ["L", 1 - l, y], ["L", 1 - l, 1], ["L", l, 1], ["Z"]], width: dw * 0.3, height: dh, fill: color, accentable: true })); }
     else kids.push(Path({ d: segments(ON[c], dw, dh), width: dw, height: dh, fill: color, accentable: true }));
@@ -72,8 +71,8 @@ widget = {
   // The number is the refresh button too
   render(ctx) {
     const cw = ctx.width - 40, ch = ctx.height - 40, v = view(ctx), small = ctx.family === "small", font = small || ctx.family === "medium" ? 13 : 17;
-    return VStack({ containerBackground: { linear: [GROUND, GROUND] }, tint: GOLD, color: INK, padding: 4, spacing: small ? 12 : 16, ...FULL },
-      Button({ action: "refresh", maxWidth: "infinity" }, display(v ? v.digits : "--.--", cw, ch - 40, GOLD, v ? "Gold price " + v.money + ", refresh" : "No gold price yet, refresh")),
+    return VStack({ containerBackground: { linear: [GROUND, GROUND] }, tint: DIGITS, color: INK, padding: 4, spacing: small ? 12 : 16, ...FULL },
+      Button({ action: "refresh", maxWidth: "infinity" }, display(v ? v.digits : "--.--", cw, ch - 40, DIGITS, v ? "Gold price " + v.money + ", refresh" : "No gold price yet, refresh")),
       Text(v ? v.asOf ?? v.name : "Gold price", { font, color: GRAY, lineLimit: 1, minScale: 0.8 }));
   },
   extraWide: ctx => widget.render(ctx),

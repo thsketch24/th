@@ -1,1 +1,30 @@
-{"skill": "fdf2773c.ff948a3a", "harness": "1.1", "name": "Gold Price", "prompt": "show the price of gold as just a number, in digital numerics, in gbp, per gram instead of per ounce", "look": {"level": 3, "style": "Digital number", "idea": "What a gram of gold costs now", "hero": "the price in seven-segment digits", "archetype": "number", "palette": "deep green, gold", "type": "seven-segment digits, default caption"}, "hosts": ["api.gold-api.com", "cdn.jsdelivr.net", "latest.currency-api.pages.dev"], "location": false, "settings": [], "connector": null, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 15}]}
+{
+ "skill": "fdf2773c.4bdefffd",
+ "harness": "1.1",
+ "name": "Gold Price",
+ "prompt": "show the price of gold as just a number, in digital numerics, in gbp, per gram instead of per ounce",
+ "look": {
+  "level": 3,
+  "style": "Digital number",
+  "idea": "What a gram of gold costs now",
+  "hero": "the price in seven-segment digits",
+  "archetype": "number",
+  "palette": "black, white",
+  "type": "seven-segment digits, default caption"
+ },
+ "hosts": [
+  "api.gold-api.com",
+  "cdn.jsdelivr.net",
+  "latest.currency-api.pages.dev"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 15
+  }
+ ]
+}

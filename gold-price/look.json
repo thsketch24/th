@@ -1,8 +1,63 @@
-{"level": 3, "use": "personal", "core": "price of gold now, change since the day before, recent trend", "asked": "", "theme": true, "build": "rates",
-"things": ["cast gold bar", "coin", "assay stamp", "balance scale", "vault door", "price board"],
-"ideas": [
-{"name": "Gold bar", "body": "flat gold ingot trapezoid in 2 gold tones, wide at the base, on deep green", "holds": "the bar carries the price as its stamped figure", "detail": "no shine, no rim, no texture", "own": true, "ground": "#0F2E26 #F2C14E #C9962B #FFFFFF, dark twin #0A211B", "type": "default", "rows": "past day at left, price at right", "fit": 5},
-{"name": "Coin stack", "body": "stacks of flat gold discs side by side on navy", "holds": "stack height is each day's price", "detail": "no faces or marks on coins", "own": true, "ground": "#14213D #F2C14E #FFFFFF, dark twin #0D1629", "type": "rounded", "rows": "day and price with small disc", "fit": 3},
-{"name": "Vault dial", "body": "large ring dial cut by the edge, gold arc on charcoal", "holds": "arc shows place between low and high of the month", "detail": "no handles or bolts", "own": true, "ground": "#1C1F24 #F2C14E #FFFFFF, dark twin #121418", "type": "default", "rows": "low, high and average lines", "fit": 3},
-{"name": "White card", "body": "white card, ink and gray text, one gold line", "holds": "line is the price over the month", "detail": "no object, no boxes", "ground": "#FFFFFF #15171A #6B7078 #9A6B00, dark twin #15171A", "type": "default", "rows": "date gray, price ink, change colored", "fit": 4, "calm": true}
-]}
+{
+ "level": 3,
+ "use": "personal",
+ "core": "price of gold now, change since the day before, recent trend",
+ "asked": "just a number, in digital numerals",
+ "theme": true,
+ "build": "rates",
+ "things": [
+  "cast gold bar",
+  "coin",
+  "assay stamp",
+  "balance scale",
+  "vault door",
+  "price board"
+ ],
+ "ideas": [
+  {
+   "name": "Gold bar",
+   "body": "flat gold ingot trapezoid in 2 gold tones, wide at the base, on deep green",
+   "holds": "the bar carries the price as its stamped figure",
+   "detail": "no shine, no rim, no texture",
+   "own": true,
+   "ground": "#0F2E26 #F2C14E #C9962B #FFFFFF, dark twin #0A211B",
+   "type": "default",
+   "rows": "past day at left, price at right",
+   "fit": 5
+  },
+  {
+   "name": "Coin stack",
+   "body": "stacks of flat gold discs side by side on navy",
+   "holds": "stack height is each day's price",
+   "detail": "no faces or marks on coins",
+   "own": true,
+   "ground": "#14213D #F2C14E #FFFFFF, dark twin #0D1629",
+   "type": "rounded",
+   "rows": "day and price with small disc",
+   "fit": 3
+  },
+  {
+   "name": "Vault dial",
+   "body": "large ring dial cut by the edge, gold arc on charcoal",
+   "holds": "arc shows place between low and high of the month",
+   "detail": "no handles or bolts",
+   "own": true,
+   "ground": "#1C1F24 #F2C14E #FFFFFF, dark twin #121418",
+   "type": "default",
+   "rows": "low, high and average lines",
+   "fit": 3
+  },
+  {
+   "name": "White card",
+   "body": "white card, ink and gray text, one gold line",
+   "holds": "line is the price over the month",
+   "detail": "no object, no boxes",
+   "ground": "#FFFFFF #15171A #6B7078 #9A6B00, dark twin #15171A",
+   "type": "default",
+   "rows": "date gray, price ink, change colored",
+   "fit": 4,
+   "calm": true
+  }
+ ],
+ "ownLook": true
+}
